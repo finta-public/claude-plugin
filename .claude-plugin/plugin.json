@@ -1,0 +1,12 @@
+{
+  "name": "finta",
+  "version": "1.0.0",
+  "description": "Manage your startup's books with Finta and follow guided setup for connected accounts.",
+  "author": {
+    "name": "Finta",
+    "email": "support@finta.com",
+    "url": "https://www.finta.com"
+  },
+  "homepage": "https://www.finta.com",
+  "keywords": ["accounting", "bookkeeping", "startups"]
+}
