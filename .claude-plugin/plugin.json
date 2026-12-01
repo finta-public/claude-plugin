@@ -1,6 +1,6 @@
 {
   "name": "finta",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Manage your startup's books with Finta and follow guided setup for connected accounts.",
   "author": {
     "name": "Finta",
@@ -8,5 +8,16 @@
     "url": "https://www.finta.com"
   },
   "homepage": "https://www.finta.com",
-  "keywords": ["accounting", "bookkeeping", "startups"]
+  "keywords": [
+    "accounting",
+    "bookkeeping",
+    "startups"
+  ],
+  "displayName": "Finta",
+  "repository": "https://github.com/finta-public/claude-plugin",
+  "icon": "./.claude-plugin/icon.png",
+  "documentationUrl": "https://github.com/finta-public/claude-plugin#connect",
+  "supportUrl": "https://github.com/finta-public/claude-plugin#support",
+  "privacyPolicyUrl": "https://www.finta.com/privacy",
+  "termsOfServiceUrl": "https://www.finta.com/terms"
 }
